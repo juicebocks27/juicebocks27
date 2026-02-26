@@ -1,5 +1,36 @@
-# 💫 About Me:
-🚀 About Me<br><br>🔭 I’m currently working on<br><br>Building scalable ML & GenAI systems (RAG pipelines, agentic workflows)<br><br>MLOps-driven deployments with FastAPI, Docker & Kubernetes<br><br>Large-scale cloud infrastructure and data engineering projects<br><br>👯 I’m looking to collaborate on<br><br>LLM research & reasoning systems<br><br>Applied ML projects (fraud detection, risk modeling, time-series forecasting)<br><br>Open-source AI tools focused on scalable, production-ready systems<br><br>🤝 I’m looking for help with<br><br>Advanced LLM optimization & evaluation techniques<br><br>Distributed ML systems & high-performance model serving<br><br>Research publication opportunities in AI/ML<br><br>🌱 I’m currently learning<br><br>Advanced agent orchestration frameworks<br><br>Efficient inference & model compression<br><br>Large-scale system design for AI platforms<br><br>💬 Ask me about<br><br>Retrieval-Augmented Generation (RAG)<br><br>Agentic LLM systems<br><br>ML model development & validation<br><br>Cloud-native ML deployment (AWS, Kubernetes, Terraform)<br><br>Fraud & risk analytics<br><br>⚡ Fun fact<br>I enjoy reading engineering blogs (Uber, Netflix tech blogs) to understand how large-scale ML systems are deployed in production — and when I’m not doing that, you’ll probably find me playing football or watching movies 🎬⚽
+# 💫 About Me
+
+🚀 **AI/ML Engineer | Data Scientist | Systems Builder**
+
+## 🔭 Currently Working On
+- Scalable ML & GenAI systems (RAG pipelines, agentic LLM workflows)
+- End-to-end MLOps deployments using FastAPI, Docker, Kubernetes & cloud platforms
+- Large-scale data engineering and high-throughput cloud infrastructure projects
+
+## 👯 Open to Collaborate On
+- LLM research, reasoning systems & evaluation frameworks
+- Applied ML use cases (fraud detection, risk modeling, time-series forecasting)
+- Open-source AI tools focused on scalable, production-ready AI systems
+
+## 🤝 Looking to Learn More About
+- Efficient LLM optimization & inference strategies
+- Distributed ML systems & high-performance model serving
+- Research collaborations in applied AI/ML
+
+## 🌱 Currently Exploring
+- Advanced agent orchestration frameworks
+- Model compression & efficient serving techniques
+- Large-scale AI system design & observability
+
+## 💬 Ask Me About
+- Retrieval-Augmented Generation (RAG)
+- Agentic LLM architectures
+- ML model development, validation & monitoring
+- Cloud-native ML systems (AWS, Kubernetes, Terraform)
+- Fraud & risk analytics
+
+## ⚡ Fun Fact
+I enjoy reading engineering blogs from companies like Uber and Netflix to understand how ML systems scale in production. Outside tech, I’m usually playing football ⚽ or watching movies 🎬.
 
 
 ## 🌐 Socials:
